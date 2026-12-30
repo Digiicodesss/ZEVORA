@@ -1,0 +1,32 @@
+[
+  {
+    "id": "all",
+    "name": "All Creations",
+    "tagline": "The Complete Haute Collection",
+    "icon": "sparkles"
+  },
+  {
+    "id": "watches",
+    "name": "Watches",
+    "tagline": "Grand Complications & Tourbillons",
+    "icon": "watch"
+  },
+  {
+    "id": "jewelry",
+    "name": "High Jewelry",
+    "tagline": "Rare Gems & Fine Gold",
+    "icon": "earring"
+  },
+  {
+    "id": "handbags",
+    "name": "Leather Goods",
+    "tagline": "Artisanal Calfskin & Exotic Leathers",
+    "icon": "handbag"
+  },
+  {
+    "id": "fragrance",
+    "name": "Perfumes",
+    "tagline": "Rare Botanical & Amber Extracts",
+    "icon": "perfume"
+  }
+]

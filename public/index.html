@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>ZEVORA | The Art of Premium Shopping</title>
+  <meta name="description" content="Discover the world of Zevora. Exclusive Grand Complications, High Jewelry, and Artisanal Leather Goods.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23d4af37'><path d='M12 2l2.4 7.2L22 12l-7.6 2.8L12 22l-2.4-7.2L2 12l7.6-2.8z'/></svg>">
+</head>
+<body>
+
+  <!-- Ambient Luxury Background Architecture -->
+  <div class="luxury-background">
+    <div class="gold-ribbon-mesh"></div>
+    <div class="gold-ribbon-mesh-2"></div>
+  </div>
+
+  <!-- Main Mobile / Responsive Shell -->
+  <main class="app-container">
+
+    <!-- Top Viewport Utility Bar -->
+    <aside class="viewport-switch-bar">
+      <div class="vip-status">
+        <span class="status-dot"></span>
+        <span id="vipStatusText">Private Client Access</span>
+      </div>
+      <button class="view-toggle-btn" id="viewToggleBtn">Full-Screen View</button>
+    </aside>
+
+    <!-- Header Navigation -->
+    <header class="header">
+      <div class="header-top">
+        <button class="icon-btn" id="searchToggle" aria-label="Search Collection" title="Search">
+          <span id="headerSearchIcon"></span>
+        </button>
+
+        <div class="header-brand" id="brandLogo">
+          <h1 class="brand-title">ZEVORA</h1>
+          <p class="brand-caption">THE ART OF PREMIUM SHOPPING</p>
+        </div>
+
+        <div class="header-actions">
+          <button class="icon-btn" id="accountBtn" aria-label="Private Client Account" title="VIP Account">
+            <span id="headerAccountIcon"></span>
+          </button>
+          <button class="icon-btn" id="bagBtn" aria-label="Shopping Bag" title="Shopping Bag">
+            <span id="headerBagIcon"></span>
+            <span class="bag-badge" id="bagCount" style="display: none;">0</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Real-time Live Search Dropdown -->
+      <div class="search-container" id="searchContainer">
+        <div class="search-input-wrap">
+          <span class="search-icon-inside">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="11" cy="11" r="7"></circle>
+              <line x1="21" y1="21" x2="16.5" y2="16.5"></line>
+            </svg>
+          </span>
+          <input type="text" id="searchInput" class="search-input" placeholder="Search Grand Complications, Jewels, Perfumes...">
+        </div>
+      </div>
+    </header>
+
+    <!-- ==========================================================
+         VIEW 1: HOME STOREFRONT VIEW
+         ========================================================== -->
+    <div id="homeView">
+      <!-- Category Bar -->
+      <nav class="category-nav" aria-label="Luxury Categories">
+        <ul class="category-list" id="categoryList">
+          <!-- Rendered dynamically via JavaScript -->
+        </ul>
+      </nav>
+
+      <!-- Hero Showcase Section -->
+      <section class="hero-section" id="heroSection">
+        <div class="hero-banner" style="background-image: url('https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=1200&q=80');">
+          <div class="hero-content">
+            <span class="hero-badge">Curated Haute Collection</span>
+            <h2 class="hero-title">Timeless Precision &amp; Sublime Elegance</h2>
+            <p class="hero-subtitle">
+              An immaculate fusion of Swiss grand complications and bespoke Parisian leathercraft.
+            </p>
+            <div class="hero-actions">
+              <button class="btn-luxury-primary" id="heroExploreBtn">
+                Explore Collections
+              </button>
+              <button class="btn-luxury-outline" id="heroWatchesBtn">
+                Watches Atelier
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Product Grid Section Header -->
+      <section class="section-header">
+        <h2 class="section-title" id="sectionTitle">Exclusive Works</h2>
+        <span class="section-counter" id="gridCounter">Curating...</span>
+      </section>
+
+      <!-- Product Grid -->
+      <section class="product-grid" id="productGrid" aria-label="Product Showcase">
+        <!-- Product cards populated dynamically -->
+      </section>
+    </div>
+
+    <!-- ==========================================================
+         VIEW 2: DEDICATED LUXURY WATCHES COLLECTION PAGE
+         ========================================================== -->
+    <div id="watchesPageView" class="watches-page-view" style="display: none;">
+      <!-- Top Navigation & Back to Home -->
+      <nav class="watches-page-topbar">
+        <button class="back-home-btn" id="watchesBackHomeBtn">
+          <span id="backHomeIcon"></span>
+          <span>Back to Home</span>
+        </button>
+        <div class="watches-breadcrumb">
+          <span>ZEVORA</span> / <span>HAUTE HORLOGERIE</span> / <span class="active-crumb">ATELIER</span>
+        </div>
+      </nav>
+
+      <!-- Dedicated Watches Hero Showcase -->
+      <section class="watches-hero-banner">
+        <div class="watches-hero-content">
+          <span class="watches-banner-badge">
+            <span id="watchesAtelierIcon"></span>
+            Haute Horlogerie Atelier
+          </span>
+          <h1 class="watches-page-title">THE LUXURY WATCHES COLLECTION</h1>
+          <p class="watches-page-desc">
+            An extraordinary curation of manual flying tourbillons, integrated column-wheel chronographs, and volcanic obsidian dress timepieces crafted in Geneva, Vallée de Joux, and Glashütte.
+          </p>
+          <div class="watches-hero-stats">
+            <div class="stat-pill"><span id="statWatchCount">10</span> Masterpieces in Vault</div>
+            <div class="stat-pill">Poinçon de Genève Standards</div>
+            <div class="stat-pill">Insured Armored Courier Delivery</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Horology Filter & Sort Control Suite -->
+      <section class="watches-filter-card">
+        <div class="filter-header">
+          <div class="filter-header-left">
+            <span class="filter-title">Filter Timepieces</span>
+            <span class="filter-count-badge" id="filterCountBadge">10 Available</span>
+          </div>
+          <button class="btn-reset-filters" id="resetWatchFiltersBtn">Reset Filters</button>
+        </div>
+
+        <div class="watches-filter-grid">
+          <!-- 1. Watch Type Filter -->
+          <div class="filter-group">
+            <label class="filter-label" for="watchTypeFilter">Watch Type</label>
+            <select class="filter-select" id="watchTypeFilter">
+              <option value="all">All Watch Types (10)</option>
+              <option value="tourbillon">Tourbillons &amp; Complications (4)</option>
+              <option value="chronograph">Automatic Chronographs (3)</option>
+              <option value="dress">Minimalist Obsidian Dress (3)</option>
+            </select>
+          </div>
+
+          <!-- 2. Brand / Atelier Origin Filter -->
+          <div class="filter-group">
+            <label class="filter-label" for="watchBrandFilter">Atelier / Brand</label>
+            <select class="filter-select" id="watchBrandFilter">
+              <option value="all">All Watchmaker Ateliers</option>
+              <option value="Zevora Genève">Zevora Genève (Geneva, Switzerland)</option>
+              <option value="Zevora Vallée de Joux">Zevora Vallée de Joux (Switzerland)</option>
+              <option value="Zevora Le Locle">Zevora Le Locle (Switzerland)</option>
+              <option value="Zevora Glashütte">Zevora Glashütte (Germany)</option>
+              <option value="Zevora Nyon">Zevora Nyon (Switzerland)</option>
+              <option value="Zevora La Chaux-de-Fonds">Zevora La Chaux-de-Fonds (Switzerland)</option>
+            </select>
+          </div>
+
+          <!-- 3. Price Range Filter -->
+          <div class="filter-group">
+            <label class="filter-label" for="watchPriceFilter">Price Range</label>
+            <select class="filter-select" id="watchPriceFilter">
+              <option value="all">All Price Ranges</option>
+              <option value="under25k">Under $25,000</option>
+              <option value="25k-50k">$25,000 – $50,000</option>
+              <option value="over50k">Above $50,000</option>
+            </select>
+          </div>
+
+          <!-- 4. Sort Order -->
+          <div class="filter-group">
+            <label class="filter-label" for="watchSortFilter">Sort By</label>
+            <select class="filter-select" id="watchSortFilter">
+              <option value="featured">Featured Complications</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="rating">Chronometer Precision Rating</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Quick Filter Pills -->
+        <div class="watch-quick-pills">
+          <button class="quick-pill active" data-pill-type="all">All Timepieces (10)</button>
+          <button class="quick-pill" data-pill-type="tourbillon">Tourbillons (4)</button>
+          <button class="quick-pill" data-pill-type="chronograph">Chronographs (3)</button>
+          <button class="quick-pill" data-pill-type="dress">Minimalist Dress (3)</button>
+        </div>
+      </section>
+
+      <!-- Watches Product Grid Header -->
+      <section class="section-header">
+        <h2 class="section-title">Haute Horlogerie Gallery</h2>
+        <span class="section-counter" id="watchesGridCounter">10 TIMEPIECES</span>
+      </section>
+
+      <!-- Dedicated Watches Product Grid -->
+      <section class="product-grid watches-grid" id="watchesProductGrid" aria-label="Luxury Watches Showcase">
+        <!-- Watches populated dynamically -->
+      </section>
+
+      <!-- Return to Home CTA Footer -->
+      <div class="watches-bottom-nav">
+        <button class="btn-luxury-outline" id="watchesBottomBackBtn">
+          ← Return to Zevora Home
+        </button>
+      </div>
+    </div>
+
+    <!-- Bottom Floating Navigation Bar -->
+    <nav class="bottom-tab-bar" aria-label="Bottom Navigation">
+      <button class="tab-btn active" id="tabHome">
+        <span id="tabHomeIcon"></span>
+        <span class="tab-label">Home</span>
+      </button>
+      <button class="tab-btn" id="tabCategories">
+        <span id="tabCategoriesIcon"></span>
+        <span class="tab-label">Categories</span>
+      </button>
+      <button class="tab-btn" id="tabWishlist">
+        <span id="tabWishlistIcon"></span>
+        <span class="tab-label">Wishlist</span>
+      </button>
+      <button class="tab-btn" id="tabAccount">
+        <span id="tabAccountIcon"></span>
+        <span class="tab-label">Account</span>
+      </button>
+    </nav>
+
+  </main>
+
+  <!-- Modals & Drawers Container -->
+  <div class="modal-backdrop" id="modalBackdrop">
+    <div class="modal-sheet" id="modalSheet">
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Stack -->
+  <div class="toast-container" id="toastContainer"></div>
+
+  <!-- Scripts -->
+  <script src="js/icons.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

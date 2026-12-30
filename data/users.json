@@ -1,0 +1,21 @@
+[
+  {
+    "id": "usr-vip-007",
+    "name": "Alexander Vance",
+    "email": "a.vance@zevora-couture.com",
+    "phone": "+1 (212) 555-0198",
+    "passwordSalt": "be04b80db84210a6a8bc1ceca6f749d1",
+    "passwordHash": "fe9a9c360d23e7851835324ae74c97d383c4e8f8624fac02ac8f393fdd2589b56cd83d2e6a26a6a1805d20252e84ead4b7298a691ac009cad04a1af2960d2b52",
+    "tier": "Obsidian Private Client",
+    "concierge": "Lady Vivienne Thorne",
+    "savedAddress": {
+      "recipient": "Alexander Vance",
+      "street": "740 Park Avenue, Penthouse B",
+      "city": "New York",
+      "state": "NY",
+      "postalCode": "10021",
+      "country": "United States"
+    },
+    "createdAt": "2026-01-15T09:00:00.000Z"
+  }
+]

@@ -1,0 +1,40 @@
+{
+  "user": {
+    "id": "usr-vip-007",
+    "name": "Alexander Vance",
+    "email": "a.vance@zevora-couture.com",
+    "tier": "Obsidian Private Client",
+    "concierge": "Lady Vivienne Thorne",
+    "currency": "USD",
+    "savedAddress": {
+      "recipient": "Alexander Vance",
+      "street": "740 Park Avenue, Penthouse B",
+      "city": "New York",
+      "state": "NY",
+      "postalCode": "10021",
+      "country": "United States"
+    }
+  },
+  "cart": [],
+  "wishlist": [
+    "zev-001"
+  ],
+  "orders": [
+    {
+      "id": "ZEV-2026-9041",
+      "date": "2026-11-02T14:32:00Z",
+      "status": "Delivered via Vault Courier",
+      "items": [
+        {
+          "id": "zev-004",
+          "name": "Nocturne Royal Amber Extrait de Parfum",
+          "price": 1450,
+          "quantity": 1
+        }
+      ],
+      "total": 1450,
+      "deliveryType": "Insured Private Courier",
+      "trackingNumber": "ZV-VIP-8849201"
+    }
+  ]
+}

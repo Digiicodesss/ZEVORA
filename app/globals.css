@@ -1,0 +1,97 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-background: #070709;
+  --color-foreground: #f7f4ec;
+  --color-surface: #0e0f13;
+  --color-surface-elevated: #15161c;
+  --color-muted: #9e988c;
+  --color-border: #26252b;
+  --color-border-gold: rgba(212, 175, 55, 0.28);
+  --color-gold: #d4af37;
+  --color-gold-light: #f5e298;
+  --color-gold-dark: #a68523;
+  --color-danger: #e06c60;
+  --color-success: #56b881;
+
+  --font-serif: var(--font-cinzel), "Cinzel", Georgia, serif;
+  --font-display: var(--font-playfair), "Playfair Display", Georgia, serif;
+  --font-sans: var(--font-montserrat), "Montserrat", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  * {
+    box-sizing: border-box;
+    border-color: var(--color-border);
+  }
+
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    overflow-x: clip;
+  }
+
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    overflow-x: clip;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  button:not(:disabled),
+  a[href] {
+    cursor: pointer;
+  }
+}
+
+.font-brand {
+  font-family: var(--font-serif);
+}
+
+.font-editorial {
+  font-family: var(--font-display);
+}
+
+.gold-text {
+  background: linear-gradient(125deg, #f5e298 0%, #d4af37 52%, #b48f29 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (hover: none) {
+  .hover-swap-image {
+    display: none !important;
+  }
+  .quick-view-trigger {
+    opacity: 1 !important;
+    transform: translateY(0) !important;
+  }
+}
+
+@keyframes zevora-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  animation: zevora-fade-up 0.65s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
