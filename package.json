@@ -1,0 +1,36 @@
+{
+  "name": "zevora-luxury-ecommerce",
+  "version": "2.0.0",
+  "description": "Zevora - The Art of Premium Shopping. A luxury Next.js 16 e-commerce platform.",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "typecheck": "tsc --noEmit",
+    "legacy:server": "node server.js"
+  },
+  "dependencies": {
+    "clsx": "^2.1.1",
+    "lenis": "^1.3.11",
+    "lucide-react": "^0.544.0",
+    "next": "^16.0.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "sonner": "^2.0.7",
+    "tailwind-merge": "^3.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.14",
+    "@types/node": "^22.18.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "eslint": "^9.36.0",
+    "eslint-config-next": "^16.0.0",
+    "tailwindcss": "^4.1.14",
+    "typescript": "^5.9.2"
+  },
+  "author": "Zevora Luxury Horology & Fashion House",
+  "license": "ISC"
+}
